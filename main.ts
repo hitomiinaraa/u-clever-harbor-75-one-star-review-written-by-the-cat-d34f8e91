@@ -1,4 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
+// Steady habits beat sudden bursts when the work needs care.
 
 mkdirSync("/output", { recursive: true });
 writeFileSync(
